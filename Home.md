@@ -10,8 +10,7 @@ CONDICIONES, REGLAS : En toda competencia hay reglas del chasis ya sea Tamaño, 
 
 Las maneras de conseguir chasis para esta competencia puede tener distintas maneras ya sea construirlo , comprarlo o imprimirlo en 3D.
 
-Para comprar el chasis podrías visitar la pagina de Thingiverse donde puedes encontrar chasis como por ej :
-![image](https://github.com/ezegithub5/Chasis_IITA.eze/assets/149844573/13b626c0-a338-4eaf-93d8-57fc83c9ae86)
+Para comprar el chasis podrías visitar la pagina de Thingiverse donde puedes encontrar chasis como por ej 
 
 ![image](https://github.com/ezegithub5/Chasis_IITA.eze/assets/149844573/1d130656-5ca5-41b8-b7bc-52ebbbc393e3)
 
