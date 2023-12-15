@@ -22,6 +22,8 @@ Las maneras de conseguir chasis para esta competencia puede tener distintas mane
 
 Para comprar el chasis podrías visitar la pagina de Thingiverse donde puedes encontrar chasis como por ej :
 
+#Thingiverse : https://www.thingiverse.com/search?q=chasis&page=1&type=things&sort=relevant
+
 ![image](https://github.com/ezegithub5/Chasis_IITA.eze/assets/149844573/1d130656-5ca5-41b8-b7bc-52ebbbc393e3)
 
 ![image](https://github.com/ezegithub5/Chasis_IITA.eze/assets/149844573/f1db6b4f-8544-4ca1-8c07-32c5c2881fcb)
