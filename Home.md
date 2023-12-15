@@ -54,13 +54,5 @@ Para dieñar hace falta tener las medidas de los componentes ya sea de largo , a
 ![imagen](https://github.com/ezegithub5/Chasis_IITA.eze/assets/149844573/ba306121-00d6-46e6-a503-ec52db78ce89)
 
 
-
-
-
-
-
-
-
-
 al realizar un chasis tenemos que tener en cuenta las medidas los componentes y la conectividad como tambien pueden haber errores con el diseño o con el espacio para ubicar los sensores o motores.
 
