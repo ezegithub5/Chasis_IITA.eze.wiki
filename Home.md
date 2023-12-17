@@ -54,3 +54,5 @@ Para dieñar hace falta tener las medidas de los componentes ya sea de largo , a
 
 al realizar un chasis tenemos que tener en cuenta las medidas los componentes y la conectividad como tambien pueden haber errores con el diseño o con el espacio para ubicar los sensores o motores.
 
+En este caso tuvimos el problema de la posicion o como sostener los sensores al chasis
+
