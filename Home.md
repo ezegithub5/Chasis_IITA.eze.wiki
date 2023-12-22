@@ -66,11 +66,3 @@ Al armar un chasis siempre existen errores al construir un robot tanto por el pe
 
 ![imagen](https://github.com/ezegithub5/Chasis_IITA.eze/assets/149844573/3b946b68-8778-4098-8800-2832f99f1662)
 
-
-
-
-
-
-
-
-
