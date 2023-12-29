@@ -60,9 +60,25 @@ este robot es el que participo en la competencia WRO MISIONES el robot llamado G
 
 ![imagen](https://github.com/ezegithub5/Chasis_IITA.eze/assets/149844573/29067b42-2d21-4de2-95db-fd16f92ea17d)
 
-Al armar un chasis siempre existen errores al construir un robot tanto por el peso, tamaño, las meididas al robot gruondron tubo el probrema de que no podiamos posicionar los sensores de ultrasonido que son los que detectan las paredes y le mandan la accion al servomotor para que no choque y pueda girar en direccion contraria
+Al armar un chasis siempre existen errores al construir un robot tanto por el peso, tamaño, las meididas al robot gruondron tubo el probrema de que no podiamos posicionar los sensores de ultrasonido que son los que detectan las paredes y le mandan la accion al servomotor para que no choque y pueda girar en direccion contraria.
 
 ![imagen](https://github.com/ezegithub5/Chasis_IITA.eze/assets/149844573/134d698f-6b16-4787-84bb-3d8706c8c18f)
 
 ![imagen](https://github.com/ezegithub5/Chasis_IITA.eze/assets/149844573/3b946b68-8778-4098-8800-2832f99f1662)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
